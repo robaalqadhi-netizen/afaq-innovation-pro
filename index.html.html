@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="آفاق الابتكار: اكتشف عالم الذكاء الاصطناعي والابتكار والتقنيات الحديثة.">
+<title>آفاق الابتكار | الذكاء الاصطناعي والابتكار</title>
+
+<style>
+:root {
+  --green: #218653;
+  --dark: #145638;
+  --light: #eff9f1;
+  --mint: #d8f0df;
+  --white: #ffffff;
+  --text: #24382d;
+  --muted: #64766a;
+  --shadow: 0 10px 30px rgba(30,100,60,.09);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.9;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+header {
+  background: rgba(255,255,255,.94);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 15px #0000000b;
+}
+
+nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--dark);
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 35px 22px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 54px);
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+.hero h1 span {
+  color: var(--green);
+}
+
+.hero p {
+  color: var(--muted);
+  margin: 18px 0 25px;
+  font-size: 17px;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--green);
+  background: var(--mint);
+  padding: 7px 17px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: var(--green);
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+}
+
+.hero-image {
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.image-note {
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  background: white;
+  padding: 12px 18px;
+  border-radius: 13px;
+  color: var(--dark);
+  font-weight: bold;
+}
+
+section {
+  max-width: 1200px;
+  margin: 65px auto;
+  padding: 0 22px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  color: var(--dark);
+  font-size: 30px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.about {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.feature {
+  background: #e2f3e6;
+  padding: 30px;
+  border-radius: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.feature img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.feature h2 {
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.diagram {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.diagram div {
+  background: white;
+  border: 2px solid var(--mint);
+  padding: 18px 8px;
+  border-radius: 16px;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.diagram span {
+  display: block;
+  font-size: 30px;
+}
+
+.chart-box {
+  background: white;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.chart {
+  height: 230px;
+  display: flex;
+  align-items: end;
+  justify-content: space-around;
+  gap: 16px;
+  border-bottom: 2px solid #dce9df;
+  padding: 10px 10px 0;
+}
+
+.bar-item {
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar {
+  width: 70%;
+  max-width: 75px;
+  background: linear-gradient(to top, #218653, #8bd4a5);
+  border-radius: 10px 10px 0 0;
+  transition: height .7s;
+}
+
+.bar-item small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.chart-note {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+.future {
+  background: var(--dark);
+  color: white;
+  border-radius: 25px;
+  padding: 35px;
+  text-align: center;
+}
+
+.future h2 {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.future p {
+  color: #e0f2e5;
+}
+
+.quiz {
+  background: white;
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  max-width: 750px;
+  margin: auto;
+}
+
+.quiz h3 {
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+.answer {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #d8e9dd;
+  background: #f8fcf9;
+  border-radius: 12px;
+  text-align: right;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.answer:hover {
+  border-color: var(--green);
+  background: var(--mint);
+}
+
+#result {
+  margin-top: 15px;
+  color: var(--green);
+  font-weight: bold;
+}
+
+footer {
+  background: #123e2b;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 70px;
+}
+
+footer p {
+  color: #d7eadc;
+  font-size: 13px;
+}
+
+@media(max-width: 800px) {
+  .hero, .feature {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+}
+
+@media(max-width: 550px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image img {
+    height: 260px;
+  }
+
+  .diagram {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+  <div class="logo">آفاق <span>الابتكار</span></div>
+  <div class="nav-links">
+    <a href="#home">الرئيسية</a>
+    <a href="#about">عن الموقع</a>
+    <a href="#ai">الذكاء الاصطناعي</a>
+    <a href="#innovation">الابتكار</a>
+    <a href="#future">المستقبل</a>
+    <a href="#quiz">اختبر معلوماتك</a>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <div>
+    <span class="tag">نحو مستقبل أكثر ابتكارًا</span>
+    <h1>اكتشف عالم <span>الذكاء الاصطناعي</span> والابتكار</h1>
+    <p>
+      رحلة معرفية لاستكشاف التقنيات الحديثة،
+      وفهم كيف يساهم العلم والإبداع في صناعة مستقبل البشرية.
+    </p>
+    <a class="btn" href="#about">اكتشف المزيد</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=85"
+    alt="روبوت وتقنيات الذكاء الاصطناعي">
+    <div class="image-note">التقنية تصنع المستقبل ✨</div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-heading">
+    <h2>من نحن؟</h2>
+    <p>تعرف على آفاق الابتكار</p>
+  </div>
+  <div class="about">
+    <p>
+      آفاق الابتكار منصة تعليمية تقنية تهدف إلى نشر المعرفة
+      حول الذكاء الاصطناعي والابتكار والتقنيات الحديثة.
+      نسعى إلى تبسيط المفاهيم العلمية، واستكشاف التطبيقات
+      التي تساهم في تطوير التعليم والطب والصناعة والحياة اليومية.
+    </p>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="section-heading">
+    <h2>ما هو الذكاء الاصطناعي؟</h2>
+    <p>تقنية تساعد الحواسيب على تنفيذ مهام تتطلب قدرات ذكية</p>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h2>كيف يعمل الذكاء الاصطناعي؟</h2>
+      <p>
+        يعتمد الذكاء الاصطناعي على البيانات والخوارزميات
+        لاكتشاف الأنماط والتعلم منها، ثم استخدام ما تعلمه
+        في التنبؤ أو التصنيف أو توليد المحتوى.
+      </p>
+      <div class="diagram">
+        <div><span>📊</span>البيانات</div>
+        <div><span>🧠</span>التعلم والتحليل</div>
+        <div><span>💡</span>النتائج</div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85"
+    alt="تصور بصري للذكاء الاصطناعي">
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>أنواع وتطبيقات الذكاء الاصطناعي</h2>
+    <p>مجالات متنوعة تؤثر في حياتنا</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+      alt="التقنيات الطبية">
+      <div class="card-content">
+        <h3>الذكاء الاصطناعي في الطب</h3>
+        <p>يساعد في تحليل الصور الطبية ودعم الأطباء في اتخاذ القرارات.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80"
+      alt="الروبوتات">
+      <div class="card-content">
+        <h3>الروبوتات الذكية</h3>
+        <p>تستخدم في المصانع والمختبرات والمهام التي تحتاج إلى دقة.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+      alt="التعليم الرقمي">
+      <div class="card-content">
+        <h3>التعليم الذكي</h3>
+        <p>يساهم في تطوير تجارب التعلم وتقديم محتوى تعليمي متنوع.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="innovation">
+  <div class="section-heading">
+    <h2>الابتكار والتقنيات الحديثة</h2>
+    <p>أفكار تتحول إلى حلول تغير العالم</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85"
+      alt="الإلكترونيات والدوائر">
+      <div class="card-content">
+        <h3>إنترنت الأشياء</h3>
+        <p>ربط الأجهزة بالإنترنت لتبادل البيانات وتنفيذ المهام بذكاء.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=85"
+      alt="شبكات وتقنيات رقمية">
+      <div class="card-content">
+        <h3>الحوسبة السحابية</h3>
+        <p>توفير خدمات التخزين والمعالجة عبر الإنترنت.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=800&q=85"
+      alt="الواقع الافتراضي">
+      <div class="card-content">
+        <h3>الواقع الافتراضي</h3>
+        <p>إنشاء بيئات رقمية تفاعلية للتعلم والتدريب والترفيه.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>التطور التقني عبر الزمن</h2>
+    <p>رسم توضيحي لمراحل تطور التقنيات</p>
+  </div>
+
+  <div class="chart-box">
+    <div class="chart">
+      <div class="bar-item">
+        <div class="bar" style="height:25%"></div>
+        <small>الحواسيب</small>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height:45%"></div>
+        <small>الإنترنت</small>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height:65%"></div>
+        <small>الهواتف الذكية</small>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height:85%"></div>
+        <small>الذكاء الاصطناعي</small>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height:100%"></div>
+        <small>التقنيات المستقبلية</small>
+      </div>
+    </div>
+    <p class="chart-note">
+      رسم توضيحي تعليمي غير مبني على بيانات إحصائية أو قياسات فعلية.
+    </p>
+  </div>
+</section>
+
+<section id="future">
+  <div class="future">
+    <h2>كيف سيكون المستقبل؟ 🌍</h2>
+    <p>
+      قد تساهم التقنيات الحديثة في تطوير المدن الذكية،
+      وتحسين الخدمات الصحية، وتسهيل التعليم،
+      وابتكار حلول للتحديات البيئية والصناعية.
+      ويظل الإبداع البشري والمسؤولية أساس استخدام هذه التقنيات.
+    </p>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="section-heading">
+    <h2>اختبر معلوماتك</h2>
+    <p>هل أنت مستعد لتحدي الذكاء الاصطناعي؟</p>
+  </div>
+
+  <div class="quiz">
+    <h3 id="question">ما الهدف الأساسي من الذكاء الاصطناعي؟</h3>
+    <div id="answers">
+      <button class="answer" onclick="checkAnswer(0)">تشغيل الأجهزة فقط</button>
+      <button class="answer" onclick="checkAnswer(1)">تنفيذ مهام تتطلب قدرات ذكية</button>
+      <button class="answer" onclick="checkAnswer(2)">استبدال جميع البشر</button>
+    </div>
+    <p id="result"></p>
+    <button class="btn" id="next" onclick="nextQuestion()" style="display:none;margin-top:15px">
+      السؤال التالي
+    </button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2>آفاق الابتكار</h2>
+  <p>المعرفة اليوم تصنع ابتكارات الغد.</p>
+  <p>© 2026 آفاق الابتكار – جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+const questions = [
+  {
+    q: "ما الهدف الأساسي من الذكاء الاصطناعي؟",
+    a: [
+      "تشغيل الأجهزة فقط",
+      "تنفيذ مهام تتطلب قدرات ذكية",
+      "استبدال جميع البشر"
+    ],
+    correct: 1
+  },
+  {
+    q: "ما المقصود بإنترنت الأشياء؟",
+    a: [
+      "ربط الأجهزة وتبادل البيانات عبر الإنترنت",
+      "نوع من أنواع الطابعات",
+      "لغة برمجة"
+    ],
+    correct: 0
+  },
+  {
+    q: "أين يمكن استخدام الذكاء الاصطناعي؟",
+    a: [
+      "في الطب فقط",
+      "في التعليم فقط",
+      "في مجالات متعددة"
+    ],
+    correct: 2
+  }
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+function showQuestion() {
+  const q = questions[current];
+  document.getElementById("question").textContent = q.q;
+  document.getElementById("result").textContent = "";
+  document.getElementById("next").style.display = "none";
+  document.getElementById("answers").innerHTML = "";
+
+  q.a.forEach((answer, index) => {
+    const button = document.createElement("button");
+    button.className = "answer";
+    button.textContent = answer;
+    button.onclick = () => checkAnswer(index);
+    document.getElementById("answers").appendChild(button);
+  });
+
+  answered = false;
+}
+
+function checkAnswer(index) {
+  if (answered) return;
+  answered = true;
+
+  if (index === questions[current].correct) {
+    score++;
+    document.getElementById("result").textContent = "إجابة صحيحة! أحسنت 🌟";
+  } else {
+    document.getElementById("result").textContent =
+      "إجابة غير صحيحة. حاولي مرة أخرى في السؤال القادم.";
+  }
+
+  document.getElementById("next").style.display = "inline-block";
+}
+
+function nextQuestion() {
+  current++;
+
+  if (current < questions.length) {
+    showQuestion();
+  } else {
+    document.getElementById("question").textContent = "انتهى الاختبار!";
+    document.getElementById("answers").innerHTML = "";
+    document.getElementById("result").textContent =
+      "نتيجتك: " + score + " من " + questions.length;
+
+    const button = document.getElementById("next");
+    button.textContent = "إعادة الاختبار";
+    button.style.display = "inline-block";
+    button.onclick = restartQuiz;
+  }
+}
+
+function restartQuiz() {
+  current = 0;
+  score = 0;
+  document.getElementById("next").onclick = nextQuestion;
+  document.getElementById("next").textContent = "السؤال التالي";
+  showQuestion();
+}
+
+</script>
+
+</body>
+</html>
